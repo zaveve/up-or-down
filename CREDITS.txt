@@ -1,0 +1,9 @@
+UP OR DOWN
+Art, sound, music, writing and code made for this game.
+
+Fonts
+  Alfa Slab One (SIL Open Font License), Fredoka (SIL Open Font License), from Google Fonts.
+  Special Elite by Astigmatic (Apache License 2.0).
+
+Networking
+  PeerJS (MIT License), https://peerjs.com. Its free public server introduces players to each other.
